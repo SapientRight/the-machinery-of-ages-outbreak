@@ -1,0 +1,52 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tmoa_outbreak"
+version="1.8.2"
+displayName="The Machinery of Ages: Outbreak"
+description='''
+A hidden fatal infection, panic, endurance, hordes, a darker night and structures that were looted long ago. Works on its own and connects to The Machinery of Ages: Vulnus or to Triage when one of them is installed.
+'''
+
+[[mixins]]
+config="tmoa_outbreak.mixins.json"
+
+[[mixins]]
+config="tmoa_outbreak.glow.mixins.json"
+
+[[dependencies.tmoa_outbreak]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.248,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_outbreak]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_outbreak]]
+    modId="tmoa_health"
+    type="optional"
+    versionRange="[0.3.3,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tmoa_outbreak]]
+    modId="triage"
+    type="optional"
+    versionRange="[2.5.0,2.6)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tmoa_outbreak]]
+    modId="sereneseasons"
+    type="optional"
+    versionRange="[10.1,)"
+    ordering="AFTER"
+    side="BOTH"

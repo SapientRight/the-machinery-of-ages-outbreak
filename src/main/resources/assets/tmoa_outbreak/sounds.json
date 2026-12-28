@@ -1,0 +1,23 @@
+{
+  "entity.brute.ambient": {"subtitle": "subtitles.tmoa_outbreak.brute.ambient", "sounds": [{"name": "minecraft:entity.ravager.ambient", "type": "event", "volume": 0.7, "pitch": 0.62}]},
+  "entity.brute.hurt": {"subtitle": "subtitles.tmoa_outbreak.brute.hurt", "sounds": [{"name": "minecraft:entity.ravager.hurt", "type": "event", "volume": 0.8, "pitch": 0.7}]},
+  "entity.brute.death": {"subtitle": "subtitles.tmoa_outbreak.brute.death", "sounds": [{"name": "minecraft:entity.ravager.death", "type": "event", "volume": 1, "pitch": 0.65}]},
+  "entity.brute.roar": {"subtitle": "subtitles.tmoa_outbreak.brute.roar", "sounds": [{"name": "minecraft:entity.ravager.roar", "type": "event", "volume": 0.9, "pitch": 0.7}]},
+  "entity.brute.slam": {"subtitle": "subtitles.tmoa_outbreak.brute.slam", "sounds": [{"name": "minecraft:entity.zombie.break_wooden_door", "type": "event", "volume": 0.6, "pitch": 0.5}, {"name": "minecraft:entity.generic.explode", "type": "event", "volume": 0.35, "pitch": 0.75}]},
+  "entity.brute.swing": {"subtitle": "subtitles.tmoa_outbreak.brute.swing", "sounds": [{"name": "minecraft:entity.warden.attack_impact", "type": "event", "volume": 0.7, "pitch": 0.7}]},
+  "entity.brute.step": {"subtitle": "subtitles.tmoa_outbreak.brute.step", "sounds": [{"name": "minecraft:entity.ravager.step", "type": "event", "volume": 0.7, "pitch": 0.7}]},
+  "entity.screamer.ambient": {"subtitle": "subtitles.tmoa_outbreak.screamer.ambient", "sounds": [{"name": "minecraft:entity.ghast.ambient", "type": "event", "volume": 0.35, "pitch": 0.62}]},
+  "entity.screamer.hurt": {"subtitle": "subtitles.tmoa_outbreak.screamer.hurt", "sounds": [{"name": "minecraft:entity.ghast.hurt", "type": "event", "volume": 0.3, "pitch": 0.7}]},
+  "entity.screamer.death": {"subtitle": "subtitles.tmoa_outbreak.screamer.death", "sounds": [{"name": "minecraft:entity.ghast.death", "type": "event", "volume": 0.35, "pitch": 0.7}]},
+  "entity.screamer.inhale": {"subtitle": "subtitles.tmoa_outbreak.screamer.inhale", "sounds": [{"name": "minecraft:entity.warden.sonic_charge", "type": "event", "volume": 0.7, "pitch": 1.25}]},
+  "entity.screamer.scream": {"subtitle": "subtitles.tmoa_outbreak.screamer.scream", "sounds": [{"name": "minecraft:entity.ghast.scream", "type": "event", "volume": 1, "pitch": 0.75}]},
+  "entity.stalker.hurt": {"subtitle": "subtitles.tmoa_outbreak.stalker.hurt", "sounds": [{"name": "minecraft:entity.spider.hurt", "type": "event", "volume": 0.8, "pitch": 0.6}]},
+  "entity.stalker.death": {"subtitle": "subtitles.tmoa_outbreak.stalker.death", "sounds": [{"name": "minecraft:entity.spider.death", "type": "event", "volume": 0.9, "pitch": 0.55}]},
+  "entity.stalker.hiss": {"subtitle": "subtitles.tmoa_outbreak.stalker.hiss", "sounds": [{"name": "minecraft:entity.cat.hiss", "type": "event", "volume": 0.8, "pitch": 0.55}]},
+  "entity.stalker.leap": {"subtitle": "subtitles.tmoa_outbreak.stalker.leap", "sounds": [{"name": "minecraft:entity.hoglin.attack", "type": "event", "volume": 0.7, "pitch": 1.4}]},
+  "entity.bloater.ambient": {"subtitle": "subtitles.tmoa_outbreak.bloater.ambient", "sounds": [{"name": "minecraft:entity.hoglin.ambient", "type": "event", "volume": 0.6, "pitch": 0.55}]},
+  "entity.bloater.hurt": {"subtitle": "subtitles.tmoa_outbreak.bloater.hurt", "sounds": [{"name": "minecraft:entity.zombie.hurt", "type": "event", "volume": 0.8, "pitch": 0.6}]},
+  "entity.bloater.death": {"subtitle": "subtitles.tmoa_outbreak.bloater.death", "sounds": [{"name": "minecraft:entity.slime.death", "type": "event", "volume": 1, "pitch": 0.5}]},
+  "entity.bloater.swell": {"subtitle": "subtitles.tmoa_outbreak.bloater.swell", "sounds": [{"name": "minecraft:entity.hoglin.converted_to_zombified", "type": "event", "volume": 0.8, "pitch": 0.6}]},
+  "entity.bloater.burst": {"subtitle": "subtitles.tmoa_outbreak.bloater.burst", "sounds": [{"name": "minecraft:entity.slime.squish", "type": "event", "volume": 1, "pitch": 0.5}, {"name": "minecraft:entity.generic.explode", "type": "event", "volume": 0.3, "pitch": 1.4}]}
+}

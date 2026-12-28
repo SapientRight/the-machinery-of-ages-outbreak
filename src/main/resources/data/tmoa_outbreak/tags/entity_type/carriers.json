@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:zombie_villager",
+    "tmoa_outbreak:brute",
+    "tmoa_outbreak:screamer",
+    "tmoa_outbreak:stalker",
+    "tmoa_outbreak:bloater"
+  ]
+}

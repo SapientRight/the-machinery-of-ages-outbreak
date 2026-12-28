@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.tmoa.outbreak.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NaturalSpawnerMixin",
+    "StructureTemplateMixin",
+    "ZombieMixin"
+  ],
+  "client": ["ChatComponentMixin", "ClientPacketListenerMixin", "GuiMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

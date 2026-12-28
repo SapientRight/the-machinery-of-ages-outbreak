@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:melon_slice",
+    "minecraft:potion",
+    {"id": "farmersdelight:melon_juice", "required": false},
+    {"id": "farmersdelight:melon_popsicle", "required": false},
+    {"id": "farmersdelight:fruit_salad", "required": false},
+    {"id": "farmersdelight:mixed_salad", "required": false},
+    {"id": "triage:water_flask", "required": false},
+    {"id": "triage:salts_flask", "required": false}
+  ]
+}

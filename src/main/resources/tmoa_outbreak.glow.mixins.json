@@ -1,0 +1,10 @@
+{
+  "required": false,
+  "package": "dev.tmoa.outbreak.mixin.glow",
+  "plugin": "dev.tmoa.outbreak.compat.GlowPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GlowBoxMixin", "GlowPassMixin"],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

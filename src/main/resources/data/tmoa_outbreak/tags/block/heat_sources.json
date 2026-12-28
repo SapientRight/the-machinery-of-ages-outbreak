@@ -1,0 +1,27 @@
+{
+  "values": [
+    "#minecraft:campfires",
+    "#minecraft:fire",
+    "minecraft:lava",
+    "minecraft:lava_cauldron",
+    "minecraft:magma_block",
+    "minecraft:furnace",
+    "minecraft:blast_furnace",
+    "minecraft:smoker",
+    {"id": "create:blaze_burner", "required": false},
+    {"id": "create:lit_blaze_burner", "required": false},
+    {"id": "farmersdelight:stove", "required": false},
+    {"id": "refurbished_furniture:light_stove", "required": false},
+    {"id": "refurbished_furniture:dark_stove", "required": false},
+    {"id": "refurbished_furniture:frying_pan", "required": false},
+    {"id": "tfmg:firebox", "required": false},
+    {"id": "tfmg:flarestack", "required": false},
+    {"id": "tfmg:blue_fire", "required": false},
+    {"id": "tfmg:green_fire", "required": false},
+    {"id": "tfmg:lithium_fire", "required": false},
+    {"id": "gtceu:bronze_firebox_casing", "required": false},
+    {"id": "gtceu:steel_firebox_casing", "required": false},
+    {"id": "gtceu:titanium_firebox_casing", "required": false},
+    {"id": "gtceu:tungstensteel_firebox_casing", "required": false}
+  ]
+}

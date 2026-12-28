@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {"type": "neoforge:not", "value": "#c:no_default_monsters"}
+    ]
+  },
+  "spawners": {"type": "minecraft:zombie", "weight": 300, "minCount": 3, "maxCount": 5}
+}
