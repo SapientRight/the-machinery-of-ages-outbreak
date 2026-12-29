@@ -57,10 +57,8 @@ Minecraft 1.21.1 with NeoForge 21.1.248 or newer. Nothing else is required.
 ## Works well with
 
 - **The Machinery of Ages: Vulnus 0.3.3 or newer:** wounds, treatment and illness on thirteen body parts. Hits from the infected then leave real wounds, and both mods share one body temperature. Use Vulnus or Triage, not both.
-- **Triage (Health System) 2.5.x:** if it is installed, the wounds become real ones. They land on its seven body parts, lacerations and bites bleed, and you treat them with its bandages. Set `heatStress` to `false` in the `[diseases]` section of `triage-server.toml`, or both mods will punish the same heat. Other versions of Triage are not supported, and the game will not start with them.
 - **Serene Seasons 10.1:** winter gets colder and summer warmer.
-- **Blue's Better Zombies**, a resource pack that needs Entity Model Features and Entity Texture Features. Outbreak does not change how zombies look. This is the pack used in The Machinery of Ages.
-
+  
 ## Settings
 
 Open the Mods menu, choose Outbreak and press Config. Every setting is explained there in English, Turkish and Russian. The same settings are in `config/tmoa_outbreak-common.toml` and `config/tmoa_outbreak-client.toml`: infection chances, time until death, zombie health and speed, the day, chance and limits of each special infected, body temperature, horde size and timing, endurance, baby zombies, fog, sounds and icons.
